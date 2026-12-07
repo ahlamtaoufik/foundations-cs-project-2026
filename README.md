@@ -21,3 +21,8 @@ section ends with a short comment on the numbers.
 The notebook needs Python 3 with pandas and an internet connection, because question 8 reads the GDP data
 directly from the Our World in Data website. Put the notebook and the CSV file in the same folder, open the
 notebook in Jupyter and run all the cells.
+
+## Use of AI
+
+I used Claude Opus 5.5 to learn how to use GitHub, to improve the appearance of the notebook and to review the
+finished work. The last section of the notebook describes this in detail.
