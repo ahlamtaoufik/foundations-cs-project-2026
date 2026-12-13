@@ -8,9 +8,7 @@ The notebook `student_dropout_analysis.ipynb` answers the nine questions of the 
 that says whether each student has dropped out. Questions 8 and 9 add the GDP per capita published by
 Our World in Data.
 
-The analysis uses pandas and the `re` module. Every result is checked with `assert` statements, and every
-section ends with a short comment on the numbers.
-
+The analysis uses pandas and the `re` module. The main results are checked with assert statements, and every section ends with a short comment on the numbers.
 ## Files
 
 * `student_dropout_analysis.ipynb` is the notebook with the code, the results and the comments.
@@ -24,5 +22,4 @@ notebook in Jupyter and run all the cells.
 
 ## Use of AI
 
-I used Claude Opus 5.5 to learn how to use GitHub, to improve the appearance of the notebook and to review the
-finished work. The last section of the notebook describes this in detail.
+I used Claude (Anthropic) to learn how to use GitHub, to improve the appearance of the notebook and to review the finished work. The last section of the notebook describes this in detail.
